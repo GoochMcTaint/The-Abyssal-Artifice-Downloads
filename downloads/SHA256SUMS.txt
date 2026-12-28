@@ -1,4 +1,0 @@
-bd5db46c9c23ac79152cac881c0e2712e8977026af2380ff04ad7cb8a02b692d  The-Abyssal-Artifice-0.1.0-android.apk
-2731a9898ab503607563649e6c588b4aa0bc94f9314e8ecf1ea0980bb564f83d  The-Abyssal-Artifice-0.1.0-linux.AppImage
-ad34de1ffc93d66ecb1cb2ebf997212f901c7830e5513b4750e57113eea5d908  The-Abyssal-Artifice-0.1.0-linux.deb
-897354120c9238b3c3bb116aecebd6802a85e0217a8692763702e498f2ddaf14  The-Abyssal-Artifice-0.1.0-windows.exe

@@ -1,6 +1,8 @@
-# The Abyssal Artifice
+# The Seat Below
 
 A cosmic horror dice game of bluffing and bad odds. Hide your dice, raise the bid, and don't let it catch you lying.
+
+This game was first released as **The Abyssal Artifice**. It's the same game, and some downloads below still carry the old name.
 
 ![The Hollow Acolyte waits across a candlelit table while you choose how many dice to bid](screenshot.png)
 
@@ -19,6 +21,6 @@ This is an early test version and isn't signed by a store. Windows may say it "p
 
 On a computer, press **F11** for full screen.
 
-**Loud sudden sounds and jumpscares.** The mute button is in the top right. On Android, it's under the cog.
+**Loud sudden sounds, jumpscares and flickering light.** The mute button is in the top right. On Android, it's under the cog.
 
 SHA-256 checksums: the Windows and Linux files are in [SHA256SUMS.txt](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/SHA256SUMS.txt). Android 0.2.1 is `3425b50e1fbbbd2b5d4c7a0fed8ae42c3416f7977bd677dce6108fb4d7207c05`.

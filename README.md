@@ -4,19 +4,21 @@ A cosmic horror dice game of bluffing and bad odds. Hide your dice, raise the bi
 
 ![The Hollow Acolyte waits across a candlelit table while you choose how many dice to bid](screenshot.png)
 
-## Download version 0.1.0
+## Download
 
 | System | Download | Size | How to start it |
 | --- | --- | --- | --- |
-| Windows 10 or 11 | [Windows game (.exe)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-windows.exe) | 102 MB | Open it. Nothing is installed. |
-| Linux, any | [Linux game (.AppImage)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-linux.AppImage) | 99 MB | Allow it to run as a program, then open it. |
-| Debian or Ubuntu | [Linux package (.deb)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-linux.deb) | 99 MB | `sudo apt install ./The-Abyssal-Artifice-0.1.0-linux.deb` |
-| Android 7 or newer | [Android game (.apk)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-android.apk) | 3 MB | Open it on your phone and allow the install. |
+| Windows 10 or 11 | [Windows game 0.1.0 (.exe)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-windows.exe) | 102 MB | Open it. Nothing is installed. |
+| Linux, any | [Linux game 0.1.0 (.AppImage)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-linux.AppImage) | 99 MB | Allow it to run as a program, then open it. |
+| Debian or Ubuntu | [Linux package 0.1.0 (.deb)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-linux.deb) | 99 MB | `sudo apt install ./The-Abyssal-Artifice-0.1.0-linux.deb` |
+| Android 7 or newer | [Android game 0.1.2 (.apk)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.2/The-Abyssal-Artifice-0.1.2-android.apk) | 3 MB | Open it on your phone and allow the install. |
+
+On Android, later updates come through the game: open **Settings** (the cog) and press **Check for updates**. If you have Android version 0.1.0, uninstall it before installing this one. That happens only once, and your current run will be lost.
 
 This is an early test version and isn't signed by a store. Windows may say it "protected your PC": choose **More info**, then **Run anyway**. Android will ask you to allow installs from your browser or file app. The Windows version hasn't been tried on many PCs yet, so please report problems.
 
 On a computer, press **F11** for full screen.
 
-**Loud sudden sounds and jumpscares.** The mute button is in the top right.
+**Loud sudden sounds and jumpscares.** The mute button is in the top right. On Android, it's under the cog.
 
-The files' SHA-256 checksums are in [SHA256SUMS.txt](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/SHA256SUMS.txt).
+SHA-256 checksums: the Windows and Linux files are in [SHA256SUMS.txt](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/SHA256SUMS.txt). Android 0.1.2 is `c53a77b055cbf33d61f7e9875c4ce9f0823a4418627cd01f6b4736a7860da606`.

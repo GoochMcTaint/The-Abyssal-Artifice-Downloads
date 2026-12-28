@@ -21,3 +21,5 @@ This is an early test version and isn't signed by a store. Windows may say it "p
 On a computer, press **F11** for full screen.
 
 **Loud sudden sounds and jumpscares.** The mute button is in the top right.
+
+The files' SHA-256 checksums are in `SHA256SUMS.txt` with each release.

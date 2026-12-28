@@ -1,6 +1,4 @@
-# Hollow Covenant
-
-*First released as The Abyssal Artifice. Some downloads still carry that name.*
+# The Abyssal Artifice
 
 A cosmic horror dice game of bluffing and bad odds. Hide your dice, raise the bid, and don't let it catch you lying.
 

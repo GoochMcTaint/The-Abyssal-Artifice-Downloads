@@ -13,7 +13,7 @@ This game was first released as **The Abyssal Artifice**. It's the same game, an
 | Windows 10 or 11 | [Windows game 0.1.0 (.exe)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-windows.exe) | 102 MB | Open it. Nothing is installed. |
 | Linux, any | [Linux game 0.1.0 (.AppImage)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-linux.AppImage) | 99 MB | Allow it to run as a program, then open it. |
 | Debian or Ubuntu | [Linux package 0.1.0 (.deb)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/The-Abyssal-Artifice-0.1.0-linux.deb) | 99 MB | `sudo apt install ./The-Abyssal-Artifice-0.1.0-linux.deb` |
-| Android 7 or newer | [Android game 0.2.5 (.apk)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.2.5/The-Seat-Below-0.2.5-android.apk) | 3 MB | Open it on your phone and allow the install. |
+| Android 7 or newer | [Android game 0.2.6 (.apk)](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.2.6/The-Seat-Below-0.2.6-android.apk) | 3 MB | Open it on your phone and allow the install. |
 
 On Android, later updates come through the game: open **Settings** (the cog) and press **Check for updates**. If you have Android version 0.1.0, uninstall it before installing this one. That happens only once, and your current run will be lost.
 
@@ -23,4 +23,4 @@ On a computer, press **F11** for full screen.
 
 **Loud sudden sounds, jumpscares and flickering light.** The mute button is in the top right. On Android, it's under the cog.
 
-SHA-256 checksums: the Windows and Linux files are in [SHA256SUMS.txt](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/SHA256SUMS.txt). Android 0.2.5 is `b05337e18b6cbea1b5280854cc5585ac588a58eafb22dc412db6366c1a0b15f9`.
+SHA-256 checksums: the Windows and Linux files are in [SHA256SUMS.txt](https://github.com/GoochMcTaint/The-Abyssal-Artifice-Downloads/releases/download/v0.1.0/SHA256SUMS.txt). Android 0.2.6 is `6d0b76bcd461f35a93cad00e2cf69477d7a9f489dd95f69ac32207ccdacb3abc`.
